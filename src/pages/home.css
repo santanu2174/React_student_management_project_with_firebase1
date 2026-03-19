@@ -1,0 +1,106 @@
+/* Premium Table Styling */
+.table-styled {
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 40px auto;
+    font-size: 0.95rem;
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 90%;
+    max-width: 1200px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.table-styled thead tr {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    color: #ffffff;
+    text-align: left;
+    font-weight: 600;
+}
+
+.table-styled th,
+.table-styled td {
+    padding: 16px 20px;
+}
+
+.table-styled th {
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.85rem;
+    border-bottom: none;
+}
+
+.table-styled tbody tr {
+    /* To create internal borders on separate collapse */
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.table-styled tbody td {
+    border-bottom: 1px solid #eef2f5;
+}
+
+.table-styled tbody tr:last-of-type td {
+    border-bottom: 2px solid #3b82f6;
+}
+
+.table-styled tbody tr:hover {
+    background-color: #f8fafc;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    transform: scale(1.002);
+}
+
+.table-styled tbody tr:hover td {
+    background-color: transparent; /* Keep hover background */
+}
+
+/* Styling for future action buttons */
+.btn-edit,
+.btn-delete {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    color: #fff;
+    margin-right: 8px;
+}
+
+.btn-edit {
+    background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+    box-shadow: 0 4px 6px rgba(16, 185, 129, 0.2);
+}
+
+.btn-edit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(16, 185, 129, 0.3);
+}
+
+.btn-delete {
+    background: linear-gradient(135deg, #ef4444 0%, #f87171 100%);
+    box-shadow: 0 4px 6px rgba(239, 68, 68, 0.2);
+    margin-right: 0;
+}
+
+.btn-delete:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(239, 68, 68, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .table-styled {
+        width: 100%;
+        font-size: 0.85rem;
+        border-radius: 0;
+    }
+    .table-styled th, .table-styled td {
+        padding: 12px 10px;
+    }
+}

@@ -1,0 +1,40 @@
+.header{
+    width: 100%;
+    overflow: hidden;
+    background-color: #000000;
+}
+
+.header p{
+    float: left;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 17px;
+    line-height: 15px;
+    border-radius: 4px;
+}
+
+.header p.logo{
+    font-size: 25px;
+    font-weight: bold;
+    color: red;
+}
+
+.header p.active{
+    background-color: green;
+    color: azure;
+}
+
+.header-right{
+    float: right;
+}
+.inputfield{
+    width: 40%;
+    padding: 1px;
+    margin-top: 5px;
+    margin-right: 6px;
+    border: none;;
+}
+
+
